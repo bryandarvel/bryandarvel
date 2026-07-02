@@ -8,9 +8,9 @@
 
 - 🎓 Tech student at **IFSUL** and developer at **SPLENDA IT LTDA**
 - 🧠 Currently learning **JavaScript, Node.js, Express, Vite, Prisma, Vercel and Railway**
-- 🚀 Building **Léxis** — my final project, an AI-powered web platform for ENEM essay teachers
+- 🚀 Building **Léxis** - my final project, an AI-powered web platform for ENEM essay teachers
 - 📊 Passionate about **data** and the intersection between technology and language
-- 📖 In my free time, I read with a pen in hand — there's always a post-it nearby
+- 📖 In my free time, I read with a pen in hand, there's always a post-it nearby
 
 <br clear="right"/>
 
