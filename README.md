@@ -46,19 +46,6 @@
   <img src="https://skillicons.dev/icons?i=express,github&perline=7" alt="Skills"/>
 </p>
 
-## 📊 GitHub Stats
-
-| ![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=bryandarvel&show_icons=true&theme=tokyonight&hide_border=true&count_private=true) | ![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app?user=bryandarvel&theme=tokyonight&hide_border=true) |
-|---|---|
-
-[![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=bryandarvel&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)](https://github.com/bryandarvel)
-
----
-
-## 📈 Contribution Graph
-
-[![GitHub Chart](https://ghchart.rshah.org/6C63FF/bryandarvel)](https://github.com/bryandarvel)
-
 ---
 
 ## 📬 Where to find me
