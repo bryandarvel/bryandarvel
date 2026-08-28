@@ -1,7 +1,5 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=600&lines=Hey%2C+I'm+Bryan+Darvel+%F0%9F%91%8B%F0%9F%8F%BB;Student+%26+Developer;Data+%26+Web+Area;Always+building+something+new)](https://git.io/typing-svg)
 
-![Profile views](https://komarev.com/ghpvc/?username=bryandarvel&label=Profile%20Views&color=6C63FF&style=for-the-badge)
-
 ## 👨‍💻 About me
 
 <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/coding.gif" width="380" align="right" />
