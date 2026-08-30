@@ -1,20 +1,20 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=600&lines=Hey%2C+I'm+Bryan+Darvel+%F0%9F%91%8B%F0%9F%8F%BB;Student+%26+Developer;Data+%26+Web+Area;Always+building+something+new)](https://git.io/typing-svg)
 
-## 👨‍💻 About me
+## About me
 
 <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/coding.gif" width="380" align="right" />
 
-- 🎓 Tech student at **IFSUL** and developer at **SPLENDA IT LTDA**
-- 🧠 Currently learning **JavaScript, Node.js, Express, Vite, Prisma, Vercel and Railway**
-- 🚀 Building **Léxis** - my final project, an AI-powered web platform for ENEM essay teachers
-- 📊 Passionate about **data** and the intersection between technology and language
-- 📖 In my free time, I read with a pen in hand, there's always a post-it nearby
+-  Tech student at **IFSUL** and developer at **SPLENDA IT LTDA**
+-  Currently learning **JavaScript, Node.js, Express, Vite, Prisma, Vercel and Railway**
+-  Building **Léxis** - my final project, an AI-powered web platform for ENEM essay teachers
+-  Passionate about **data** and the intersection between technology and language
+-  In my free time, I read with a pen in hand, there's always a post-it nearby
 
 <br clear="right"/>
 
 ---
 
-## 🚀 Featured Project
+## Featured Project
 
 ### [Léxis](https://github.com/bryandarvel) - AI-Powered Web Platform for ENEM Essay Preparation
 
@@ -24,7 +24,7 @@
 
 ---
 
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" />
@@ -46,7 +46,7 @@
 
 ---
 
-## 📬 Where to find me
+## Where to find me
 
 <p align="center">
   <a href="mailto:bryancavalheiro15@gmail.com">
