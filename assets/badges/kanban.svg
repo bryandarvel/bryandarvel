@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="97" height="34" viewBox="0 0 97 34" role="img" aria-label="Kanban">
+<title>Kanban</title>
+<rect width="94" height="28" fill="#59526F"/>
+
+<svg x="7" y="5" width="18" height="18" viewBox="0 0 24 24" color="white"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v14m7-14v8m7-8v18"/></svg>
+<text x="32" y="19" fill="white" font-family="Verdana,DejaVu Sans,sans-serif" font-size="14" textLength="53" lengthAdjust="spacingAndGlyphs">Kanban</text>
+</svg>
