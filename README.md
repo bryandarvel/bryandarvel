@@ -50,44 +50,47 @@ I completed three programs:
 
 **Backend & APIs**<br>
 ![Node.js](https://img.shields.io/badge/Node.js-367137?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-333333?style=flat-square&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-007767?style=flat-square&logo=fastapi&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-397B26?style=flat-square&logo=springboot&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-475569?style=flat-square)
+![Prisma](https://img.shields.io/badge/Prisma-24374B?style=flat-square&logo=prisma&logoColor=white)
+![Swagger / OpenAPI](https://img.shields.io/badge/Swagger-386711?style=flat-square&logo=swagger&logoColor=white)
 
 **AI & integrations**<br>
-![Gemini API](https://img.shields.io/badge/Gemini_API-4858B6?style=flat-square&logo=googlegemini&logoColor=white)
-![OpenAI API](https://img.shields.io/badge/OpenAI_API-13665D?style=flat-square)
-![Claude API](https://img.shields.io/badge/Claude_API-9D462F?style=flat-square&logo=anthropic&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-BB3655?style=flat-square&logo=n8n&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-5843BF?style=flat-square&logo=ultralytics&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-343434?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-4858B6?style=flat-square&logo=googlegemini&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-5843BF?style=flat-square&logo=yolo&logoColor=white)
 
 **Databases & DevOps**<br>
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-356884?style=flat-square&logo=mysql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-17654C?style=flat-square&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-BA3D21?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-1263B5?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-BA3D21?style=flat-square&logo=git&logoColor=white)
 
 <details>
-<summary>Additional skills & tools</summary>
+<summary>Web development &amp; AI</summary>
 
-- **Web interfaces** · HTML5, CSS3, Vite, Axios, React Router, NG-ZORRO
-- **Graphics & maps** · Three.js, GSAP, Leaflet
-- **Backend frameworks & tools** · Flask, NestJS, Maven
-- **Data access** · Prisma, SQLAlchemy, JDBC, Alembic
-- **API integration** · WebSockets, Webhooks, Swagger / OpenAPI, Resend, n8n
-- **Language models** · LLMs, Generative AI APIs, Prompt engineering, Function calling, Fine-tuning
-- **AI agents & retrieval** · RAG, MCP, Hugging Face, Ollama
-- **Computer vision** · Image processing, OCR, Ultralytics
-- **Data analysis** · pandas, Jupyter Notebook, Google Colab, Power BI, Excel, Exploratory data analysis
-- **Data engineering** · Talend, ETL, Data warehousing, Data modeling, Data cleaning
-- **Databases & clients** · Oracle Database, SQLite, MariaDB, MongoDB, SQL Server, MySQL Workbench, pgAdmin
-- **Deployment** · Vercel, Railway, Render, GitHub Pages
-- **Infrastructure & automation** · Linux, WSL, Docker Compose, GitHub, GitHub Actions, CI/CD
-- **Testing** · Automated testing, Jest, JUnit, Playwright, Supertest, Postman, Insomnia
-- **Security & validation** · JWT, OAuth 2.0, Two-factor authentication, bcrypt, CORS, Zod
-- **Editors & coding assistants** · VS Code, IntelliJ IDEA, Eclipse, Cursor, GitHub Copilot, Codex, Claude Code
-- **Design & collaboration** · Figma, Canva, Jira, Trello, Notion, Scrum, Kanban
+- **Frontend** · HTML5, CSS3, Vite, Axios, React Router, Three.js, GSAP, Leaflet
+- **Backend & APIs** · Express, NestJS, SQLAlchemy, REST APIs, WebSockets, Maven
+- **AI & integrations** · OpenAI API, Claude API, OCR, Computer vision, Prompt engineering, RAG, AI agents, Ollama, Fine-tuning, LLMs, Generative AI APIs
+
+</details>
+
+<details>
+<summary>Data, databases &amp; infrastructure</summary>
+
+- **Data science & ML** · pandas, Ultralytics, Jupyter Notebook, Google Colab, Power BI, Excel, Talend, ETL, Data warehousing, Data modeling, Exploratory data analysis, Data cleaning
+- **Databases** · Oracle Database, SQLite, MongoDB, SQL Server, MySQL Workbench, pgAdmin
+- **DevOps & cloud** · GitHub, Vercel, Railway, Render, Linux, CI/CD
+
+</details>
+
+<details>
+<summary>Testing, security &amp; workflow</summary>
+
+- **Testing, security & integrations** · Postman, Insomnia, Jest, JUnit, Playwright, Supertest, Automated testing, JWT, OAuth 2.0, bcrypt, CORS, Zod, Webhooks
+- **Tools & methodologies** · VS Code, IntelliJ IDEA, Eclipse, Figma, Canva, GitHub Copilot, Codex, Claude Code, Cursor, Scrum, Kanban, Jira, Trello
 
 </details>
